@@ -1,21 +1,56 @@
-# Hi, I'm Jenya 👋
+# Jenya Goncharov
 
-Builder based in Madrid. I make iOS/macOS apps, AI tools, and backend services.
+Builder based in Madrid. I make iOS/macOS apps, AI tools, and automation pipelines.
 
-## What I ship
+14 apps shipped or in review. Everything runs on a shared Swift foundation with full localization across 30+ languages.
 
-| Project | What it does | Stack |
-|---------|-------------|-------|
-| [Wattora](https://techconcepts.org) | Real-time electricity spot prices — iOS/macOS + widget | Swift, SwiftUI, Cloudflare Workers |
-| [eXpense](https://techconcepts.org) | Expense tracker for iPhone | Swift, SwiftUI |
-| [Claude Code Power Pack](https://github.com/jenyago/claude-code-power-pack) | 151 skills, hooks & rules for Claude Code | Markdown, Shell |
-| AI API Usage Battery | Menu bar monitor for Claude/OpenAI token usage | Swift, macOS |
-| Slack × Jira AI Bot | Triage, search, and respond to Jira from Slack | Python, Claude API |
+---
+
+## Apps
+
+### Productivity & Utilities
+
+| App | Platforms | What it does |
+|-----|-----------|-------------|
+| [Wattora](https://techconcepts.org/wattora/) | iOS · macOS | Real-time electricity spot prices with home screen widgets |
+| [eXpense](https://techconcepts.org/) | iOS · macOS · watchOS | Fast expense tracker with Apple Watch entry |
+| [Phygital Timer](https://techconcepts.org/phygital-timer/) | iOS · macOS | Focus timer for physical + digital work sessions |
+| [AI API Usage Battery](https://techconcepts.org/claude-battery/) | macOS | Menu bar monitor for Claude and OpenAI token usage |
+| [PARA Mail Organizer](https://techconcepts.org/paramail/) | macOS | Email triage using the PARA method |
+| [Email Converter](https://techconcepts.org/email-converter/) | macOS · iOS | Convert email formats (EML, MBOX, MSG, PDF) |
+| [Mbox Splitter Pro](https://mbox2eml.com/mbox-splitter-pro) | macOS | Split and extract large MBOX archives |
+
+### Study & Exam Prep
+
+| App | Platforms | What it does |
+|-----|-----------|-------------|
+| [CCSE Study Guide](https://techconcepts.org/ccse/) | iOS · macOS · visionOS | UK CSCS card construction safety exam |
+| [CSCS Quiz](https://techconcepts.org/cscs-quiz/) | iOS · macOS · visionOS | CSCS card exam practice with adaptive quizzing |
+| [Patente Nautica](https://techconcepts.org/patente-nautica/) | iOS · macOS · visionOS | Italian nautical licence preparation |
+| [Quiz Patente](https://techconcepts.org/quiz-patente/) | iOS · macOS · visionOS | Italian driving licence practice |
+| [Fischerprüfung](https://techconcepts.org/fischerpruefung/) | iOS · macOS · visionOS | German fishing licence exam prep |
+| [Einbürgerungstest](https://techconcepts.org/einbuergerungstest/) | iOS · macOS · visionOS | German citizenship test preparation |
+| [Examen Civique](https://techconcepts.org/examen-civique/) | iOS · macOS · visionOS | French civic knowledge exam |
+
+---
+
+## Open Source
+
+| Project | What it does |
+|---------|-------------|
+| [Claude Code Power Pack](https://github.com/jenyago/claude-code-power-pack) | 151 skills, lifecycle hooks, and coding rules for Claude Code |
+
+---
 
 ## Stack
 
-Swift · SwiftUI · Python · TypeScript · Claude API · Node.js
+**Mobile/Desktop** — Swift · SwiftUI · WidgetKit · visionOS  
+**Backend/Automation** — Python · TypeScript · Node.js · Cloudflare Workers  
+**AI** — Claude API · Anthropic SDK · prompt engineering  
+**Infra** — DigitalOcean · Cloudflare Pages · RevenueCat · Sentry
+
+---
 
 ## Links
 
-🌐 [techconcepts.org](https://techconcepts.org) · ✉️ jenya@techconcepts.org
+🌐 [techconcepts.org](https://techconcepts.org) · ✉️ jenya@techconcepts.org · [LinkedIn](https://linkedin.com/in/ai-jenya-go)
